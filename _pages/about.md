@@ -19,7 +19,7 @@ I am a first-year Ph.D. candidate in Computer Science at the Hong Kong Universit
 - **Research Intern**, Shanghai AI Lab (June 2023 – December 2023). Advised by Prof. Yu Cheng.
 
 ## Publications
-A full list is also available on the [Publications](/publications/) page.
+A full list is also available on the [Publications]({{ site.baseurl }}/publications/) page.
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** — **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *arXiv preprint*, 2025. (First author.) GitHub code repository available.
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** — **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. *arXiv preprint*, 2025. (First author.) GitHub code repository: Vision4Chart.
 3. **On the Universal Truthfulness Hyperplane Inside LLMs** — **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He. *EMNLP 2024*. (First author.) GitHub code repository: Universal_Truthfulness_Hyperplane.
